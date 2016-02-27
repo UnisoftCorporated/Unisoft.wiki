@@ -1,7 +1,6 @@
-Historia de Usuario|
+Historia de Usuario|                              |
 -------------------|------------------------------
 Numero: 1          |	Nombre: Creación botón aplicativo |
--------------------|---------------------------------------
 Usuario: Desarrollo del software    |	Iteración Asignada: 1|
 Prioridad en Desarrollo: Alta|
 Riesgo en Desarrollo: Alta|
