@@ -5,15 +5,15 @@ Este estándar sera utilizado para los códigos que sean generados durante la re
 ----------
 Tabla de Contenidos
 -----------------
-1. [Nombres de Variables](##Nombres de Variables)
-1. [Asignación De Variables](##Asignación De Variables)
-1. [Condicionales y bucles](##Condicionales y bucles)
-1. [Identación](##Identación)
-1. [Alineación](##Alineación)
-1. [Espaciado](##Espaciado)
-1. [Comillas](##Comillas)
-1. [Comentarios](##Comentarios)
-1. [Notas](##Notas)
+1. [Nombres de Variables](#nombres de variables)
+1. [Asignación De Variables](#asignación de variables)
+1. [Condicionales y bucles](#condicionales y bucles)
+1. [Identación](#identación)
+1. [Alineación](#alineación)
+1. [Espaciado](#espaciado)
+1. [Comillas](#comillas)
+1. [Comentarios](#comentarios)
+1. [Notas](#notas)
 
 ## *Nombres de Variables*
 
