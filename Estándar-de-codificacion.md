@@ -3,17 +3,17 @@
 Este estándar sera utilizado para los códigos que sean generados durante la realización de este proyecto .
 
 ----------
-Table of Contents
+Tabla de Contenidos
 -----------------
-1. [Nombres de Variables](#Nombres de Variables)
-1. [Asignación De Variables](#Asignación De Variables)
-1. [Condicionales y bucles](#Condicionales y bucles)
-1. [Identación](#Identación)
-1. [Alineación](#Alineación)
-1. [Espaciado](#Espaciado)
-1. [Comillas](#Comillas)
-1. [Comentarios](#Comentarios)
-1. [Notas](#Notas)
+1. [Nombres de Variables](##Nombres de Variables)
+1. [Asignación De Variables](##Asignación De Variables)
+1. [Condicionales y bucles](##Condicionales y bucles)
+1. [Identación](##Identación)
+1. [Alineación](##Alineación)
+1. [Espaciado](##Espaciado)
+1. [Comillas](##Comillas)
+1. [Comentarios](##Comentarios)
+1. [Notas](##Notas)
 
 ## *Nombres de Variables*
 
