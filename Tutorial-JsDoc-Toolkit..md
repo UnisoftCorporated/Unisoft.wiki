@@ -41,4 +41,4 @@
    "\Users\Andrea\Documents\js\prueba.js" (Ruta del archivo prueba.js)
    "\Users\Andrea\Documents" (Ruta destino del html generado)
 
-   En el siguiente link se encuentra el archivo prueba.js para el ejemplo
+En el siguiente link se encuentra el archivo prueba.js para el ejemplo, ademas de el paso a paso para su uso.         https://github.com/UnisoftCorporated/Unisoft/tree/master/Documentacion/Documentacion%20JsDoc-Toolkit
