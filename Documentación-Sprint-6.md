@@ -19,7 +19,7 @@
 * **RESPONSABLE**: Andrea Ochoa.
 * **DIFICULTADES**: Ninguna.
 * **SOLUCIÓN**: Ninguna 
-* **HERRAMIENTAS USADAS**: Html5, Notepad++.
+* **HERRAMIENTAS USADAS**:  Notepad++.
 
 **********
 
@@ -118,7 +118,7 @@
 * **RESPONSABLE**: Fabian Cano.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -143,7 +143,7 @@
 * **RESPONSABLE**: Andrea Ochoa.
 * **DIFICULTADES**: 
 * **SOLUCIÓN**: 
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Enterprise Architec.
 **********
 
 ************
@@ -155,7 +155,7 @@
 * **RESPONSABLE**: Cristian Alba.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**:  
+* **HERRAMIENTAS USADAS**:  Notepad++, lenguaje Javascript.
 **********
 
 ************
@@ -180,7 +180,7 @@
 * **RESPONSABLE**: Cristian Alba
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: editor de texto notepad++.
+* **HERRAMIENTAS USADAS**: Microsoft Excel.
 
 **********
 
@@ -206,7 +206,7 @@
 * **RESPONSABLE**: Cristina Cespedes.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Microsoft Word.
 
 **********
 
@@ -219,7 +219,7 @@
 * **RESPONSABLE**: Cristina Cespedes.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: lenguaje php, Notepad++, lenguaje Javascript.
 
 **********
 
@@ -232,7 +232,7 @@
 * **RESPONSABLE**: Cristian Alba.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -245,7 +245,7 @@
 * **RESPONSABLE**: Cristina Cespedes.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -258,7 +258,7 @@
 * **RESPONSABLE**: Cristina Cespedes.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -271,7 +271,7 @@
 * **RESPONSABLE**: Cristina Cespedes.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -284,7 +284,7 @@
 * **RESPONSABLE**: Fabian Barrios.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -297,7 +297,7 @@
 * **RESPONSABLE**: Fabian Barrios.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -310,7 +310,7 @@
 * **RESPONSABLE**: Fabian Cano.
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
 
 **********
 
@@ -323,4 +323,4 @@
 * **RESPONSABLE**: Andrea Ochoa
 * **DIFICULTADES**: Ninguna
 * **SOLUCIÓN**: Ninguna
-* **HERRAMIENTAS USADAS**: 
+* **HERRAMIENTAS USADAS**: Notepad++, lenguaje Javascript.
